@@ -17,7 +17,7 @@ overrides:
   minimatch@9: 9.0.9
   # No patched 10.x release exists; its consumers only use exports that 11.x still has.
   minimatch@10: ^11.0.1
-  flatted: 3.4.4
+  flatted: 3.5.1
   ajv@>=8 <9: ^8.20.0
   immutable@^5: ^5.1.8
   brace-expansion@^1: ^1.1.18
