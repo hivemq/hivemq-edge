@@ -7,6 +7,18 @@
 
 == HiveMQ Edge
 
+[IMPORTANT]
+====
+*This repository is no longer updated. It contains the source code of HiveMQ Edge up to version 2026.17.*
+
+HiveMQ Edge is still developed and released. You find newer versions here:
+
+* Release notes and downloads: https://www.hivemq.com/changelog/
+* Docker images: https://hub.docker.com/r/hivemq/hivemq-edge
+* Documentation: https://docs.hivemq.com/hivemq-edge/index.html
+* Questions: https://community.hivemq.com/
+====
+
 image:https://img.shields.io/github/actions/workflow/status/hivemq/hivemq-edge/check.yml?branch=master[GitHub Workflow Status (with branch),link=https://github.com/hivemq/hivemq-edge/actions/workflows/check.yml?query=branch%3Amaster]
 
 HiveMQ Edge is a Java-based open-source, modular, secure by design platform which consolidates industrial workloads, unifying them into open-standards MQTT to connect to the enterprise.
@@ -85,7 +97,7 @@ The ideal place for questions or discussions about the HiveMQ Edge Edition is ou
 
 === Quick Start
 
-* Download the latest https://github.com/hivemq/hivemq-edge/releases/latest[HiveMQ Edge binary package].
+* Download the latest HiveMQ Edge binary package. The https://www.hivemq.com/changelog/[changelog] links to every release.
 * Unzip the package.
 * Run the run.sh (Linux/OSX) or run.bat (Windows) in the bin folder of the package.
 
